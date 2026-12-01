@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "updated": "2026-12-01 00:15 UTC",
- "weeks_entered": 11,
+ "updated": "2026-12-01 15:54 UTC",
+ "weeks_entered": 12,
  "reg_season_weeks": 14,
  "playoff_weeks": [
   15,
@@ -22,346 +22,344 @@
   "FIG",
   "MEANY"
  ],
- "recon_status": "LIVE",
+ "recon_status": "PASS",
  "recon": [
   {
    "team": "MARZ",
-   "weekly_total": 1387.18,
+   "weekly_total": 1522.52,
    "calculated": 1515.52,
-   "dst_pts_allowed": -128,
+   "dst_pts_allowed": 7,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "BJ",
-   "weekly_total": 1276.3,
+   "weekly_total": 1415.42,
    "calculated": 1402.42,
-   "dst_pts_allowed": -126,
+   "dst_pts_allowed": 13,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "VINO",
-   "weekly_total": 1134.5,
-   "calculated": 1234.56,
-   "dst_pts_allowed": -100,
+   "weekly_total": 1256.26,
+   "calculated": 1248.26,
+   "dst_pts_allowed": 8,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "PAT ROFF",
-   "weekly_total": 1508.9,
-   "calculated": 1589.64,
-   "dst_pts_allowed": -81,
+   "weekly_total": 1658.64,
+   "calculated": 1633.64,
+   "dst_pts_allowed": 25,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "ANT",
-   "weekly_total": 1341.04,
+   "weekly_total": 1493.68,
    "calculated": 1464.68,
-   "dst_pts_allowed": -124,
+   "dst_pts_allowed": 29,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "GUARINO",
-   "weekly_total": 1229.02,
+   "weekly_total": 1324.62,
    "calculated": 1313.62,
-   "dst_pts_allowed": -85,
+   "dst_pts_allowed": 11,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "ADAM B",
-   "weekly_total": 1445.16,
+   "weekly_total": 1601.6,
    "calculated": 1579.6,
-   "dst_pts_allowed": -134,
+   "dst_pts_allowed": 22,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "PHIL",
-   "weekly_total": 1239.86,
+   "weekly_total": 1345.06,
    "calculated": 1342.06,
-   "dst_pts_allowed": -102,
+   "dst_pts_allowed": 3,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "KARDIAN",
-   "weekly_total": 1148.12,
+   "weekly_total": 1261.24,
    "calculated": 1249.24,
-   "dst_pts_allowed": -101,
+   "dst_pts_allowed": 12,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "MERGY",
-   "weekly_total": 1345.68,
-   "calculated": 1383.8,
-   "dst_pts_allowed": -38,
-   "dst_games": 11,
-   "check": "PENDING"
+   "weekly_total": 1440.5,
+   "calculated": 1417.5,
+   "dst_pts_allowed": 23,
+   "dst_games": 12,
+   "check": "PASS"
   },
   {
    "team": "FIG",
-   "weekly_total": 1281.1,
+   "weekly_total": 1375.9,
    "calculated": 1347.9,
-   "dst_pts_allowed": -67,
+   "dst_pts_allowed": 28,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   },
   {
    "team": "MEANY",
-   "weekly_total": 1190.38,
+   "weekly_total": 1290.52,
    "calculated": 1274.52,
-   "dst_pts_allowed": -84,
+   "dst_pts_allowed": 16,
    "dst_games": 12,
-   "check": "PENDING"
+   "check": "PASS"
   }
  ],
- "flags": [
-  "Game log shows 12 games but Weekly Scores has 11 weeks. Week in progress; reconciliation will settle once scores are entered."
- ],
+ "flags": [],
  "standings": [
   {
    "team": "PAT ROFF",
-   "W": 18,
+   "W": 20,
    "L": 4,
    "T": 0,
-   "win_pct": 0.8182,
-   "h2h": "7-4-0",
-   "median": "11-0-0",
-   "allplay": "96-25-0",
-   "allplay_pct": 0.7934,
-   "exp_h2h_wins": 8.73,
-   "luck": 42.1,
-   "perf_rating": 77.8,
-   "PF": 1508.9,
-   "PA": 1305.26,
-   "PPG": 137.17,
-   "G": 11,
+   "win_pct": 0.8333,
+   "h2h": "8-4-0",
+   "median": "12-0-0",
+   "allplay": "105-27-0",
+   "allplay_pct": 0.7955,
+   "exp_h2h_wins": 9.55,
+   "luck": 43.6,
+   "perf_rating": 78.8,
+   "PF": 1658.64,
+   "PA": 1400.06,
+   "PPG": 138.22,
+   "G": 12,
    "seed": 1,
    "status": "bye"
   },
   {
    "team": "ADAM B",
-   "W": 16,
+   "W": 18,
    "L": 6,
    "T": 0,
-   "win_pct": 0.7273,
-   "h2h": "8-3-0",
-   "median": "8-3-0",
-   "allplay": "84-37-0",
-   "allplay_pct": 0.6942,
-   "exp_h2h_wins": 7.64,
-   "luck": 51.7,
-   "perf_rating": 68.8,
-   "PF": 1445.16,
-   "PA": 1305.26,
-   "PPG": 131.38,
-   "G": 11,
+   "win_pct": 0.75,
+   "h2h": "9-3-0",
+   "median": "9-3-0",
+   "allplay": "95-37-0",
+   "allplay_pct": 0.7197,
+   "exp_h2h_wins": 8.64,
+   "luck": 51.5,
+   "perf_rating": 70.9,
+   "PF": 1601.6,
+   "PA": 1400.86,
+   "PPG": 133.47,
+   "G": 12,
    "seed": 2,
    "status": "bye"
   },
   {
    "team": "MARZ",
-   "W": 14,
+   "W": 16,
    "L": 8,
    "T": 0,
-   "win_pct": 0.6364,
-   "h2h": "8-3-0",
-   "median": "6-5-0",
-   "allplay": "74-47-0",
-   "allplay_pct": 0.6116,
-   "exp_h2h_wins": 6.73,
-   "luck": 55.8,
-   "perf_rating": 60.1,
-   "PF": 1387.18,
-   "PA": 1255.96,
-   "PPG": 126.11,
-   "G": 11,
+   "win_pct": 0.6667,
+   "h2h": "9-3-0",
+   "median": "7-5-0",
+   "allplay": "81-51-0",
+   "allplay_pct": 0.6136,
+   "exp_h2h_wins": 7.36,
+   "luck": 56.8,
+   "perf_rating": 61.1,
+   "PF": 1522.52,
+   "PA": 1369.08,
+   "PPG": 126.88,
+   "G": 12,
    "seed": 3,
+   "status": "playoff"
+  },
+  {
+   "team": "ANT",
+   "W": 15,
+   "L": 9,
+   "T": 0,
+   "win_pct": 0.625,
+   "h2h": "7-5-0",
+   "median": "8-4-0",
+   "allplay": "76-56-0",
+   "allplay_pct": 0.5758,
+   "exp_h2h_wins": 6.91,
+   "luck": 50.4,
+   "perf_rating": 56.9,
+   "PF": 1493.68,
+   "PA": 1300.44,
+   "PPG": 124.47,
+   "G": 12,
+   "seed": 4,
    "status": "playoff"
   },
   {
    "team": "MERGY",
    "W": 14,
-   "L": 8,
+   "L": 10,
    "T": 0,
-   "win_pct": 0.6364,
-   "h2h": "7-4-0",
-   "median": "7-4-0",
-   "allplay": "69-52-0",
-   "allplay_pct": 0.5702,
-   "exp_h2h_wins": 6.27,
-   "luck": 53.3,
-   "perf_rating": 55.0,
-   "PF": 1345.68,
-   "PA": 1227.44,
-   "PPG": 122.33,
-   "G": 11,
-   "seed": 4,
-   "status": "playoff"
-  },
-  {
-   "team": "ANT",
-   "W": 13,
-   "L": 9,
-   "T": 0,
-   "win_pct": 0.5909,
-   "h2h": "6-5-0",
-   "median": "7-4-0",
-   "allplay": "66-55-0",
-   "allplay_pct": 0.5455,
-   "exp_h2h_wins": 6.0,
-   "luck": 50.0,
-   "perf_rating": 53.8,
-   "PF": 1341.04,
-   "PA": 1200.3,
-   "PPG": 121.91,
-   "G": 11,
+   "win_pct": 0.5833,
+   "h2h": "7-5-0",
+   "median": "7-5-0",
+   "allplay": "70-62-0",
+   "allplay_pct": 0.5303,
+   "exp_h2h_wins": 6.36,
+   "luck": 52.7,
+   "perf_rating": 51.4,
+   "PF": 1440.5,
+   "PA": 1366.56,
+   "PPG": 120.04,
+   "G": 12,
    "seed": 5,
    "status": "playoff"
   },
   {
    "team": "BJ",
-   "W": 12,
+   "W": 14,
    "L": 10,
    "T": 0,
-   "win_pct": 0.5455,
-   "h2h": "7-4-0",
-   "median": "5-6-0",
-   "allplay": "67-54-0",
-   "allplay_pct": 0.5537,
-   "exp_h2h_wins": 6.09,
-   "luck": 54.1,
-   "perf_rating": 50.7,
-   "PF": 1276.3,
-   "PA": 1239.64,
-   "PPG": 116.03,
-   "G": 11,
+   "win_pct": 0.5833,
+   "h2h": "8-4-0",
+   "median": "6-6-0",
+   "allplay": "75-57-0",
+   "allplay_pct": 0.5682,
+   "exp_h2h_wins": 6.82,
+   "luck": 54.9,
+   "perf_rating": 53.0,
+   "PF": 1415.42,
+   "PA": 1334.46,
+   "PPG": 117.95,
+   "G": 12,
    "seed": 6,
    "status": "playoff"
   },
   {
    "team": "FIG",
    "W": 9,
-   "L": 13,
+   "L": 15,
    "T": 0,
-   "win_pct": 0.4091,
-   "h2h": "5-6-0",
-   "median": "4-7-0",
-   "allplay": "59-61-1",
-   "allplay_pct": 0.4917,
+   "win_pct": 0.375,
+   "h2h": "5-7-0",
+   "median": "4-8-0",
+   "allplay": "59-72-1",
+   "allplay_pct": 0.4508,
    "exp_h2h_wins": 5.41,
-   "luck": 48.1,
-   "perf_rating": 49.9,
-   "PF": 1281.1,
-   "PA": 1317.1,
-   "PPG": 116.46,
-   "G": 11,
+   "luck": 48.3,
+   "perf_rating": 46.8,
+   "PF": 1375.9,
+   "PA": 1466.84,
+   "PPG": 114.66,
+   "G": 12,
    "seed": 7,
    "status": "out"
   },
   {
    "team": "GUARINO",
    "W": 8,
-   "L": 14,
+   "L": 16,
    "T": 0,
-   "win_pct": 0.3636,
-   "h2h": "3-8-0",
-   "median": "5-6-0",
-   "allplay": "50-71-0",
-   "allplay_pct": 0.4132,
-   "exp_h2h_wins": 4.55,
-   "luck": 43.0,
-   "perf_rating": 41.0,
-   "PF": 1229.02,
-   "PA": 1369.2,
-   "PPG": 111.73,
-   "G": 11,
+   "win_pct": 0.3333,
+   "h2h": "3-9-0",
+   "median": "5-7-0",
+   "allplay": "52-80-0",
+   "allplay_pct": 0.3939,
+   "exp_h2h_wins": 4.73,
+   "luck": 42.8,
+   "perf_rating": 38.6,
+   "PF": 1324.62,
+   "PA": 1525.64,
+   "PPG": 110.38,
+   "G": 12,
    "seed": 8,
    "status": "out"
   },
   {
    "team": "MEANY",
    "W": 8,
-   "L": 14,
+   "L": 16,
    "T": 0,
-   "win_pct": 0.3636,
-   "h2h": "4-7-0",
-   "median": "4-7-0",
-   "allplay": "43-78-0",
-   "allplay_pct": 0.3554,
-   "exp_h2h_wins": 3.91,
-   "luck": 50.4,
-   "perf_rating": 38.3,
-   "PF": 1190.38,
-   "PA": 1394.64,
-   "PPG": 108.22,
-   "G": 11,
+   "win_pct": 0.3333,
+   "h2h": "4-8-0",
+   "median": "4-8-0",
+   "allplay": "46-86-0",
+   "allplay_pct": 0.3485,
+   "exp_h2h_wins": 4.18,
+   "luck": 49.2,
+   "perf_rating": 36.5,
+   "PF": 1290.52,
+   "PA": 1547.28,
+   "PPG": 107.54,
+   "G": 12,
    "seed": 9,
    "status": "out"
   },
   {
    "team": "KARDIAN",
    "W": 8,
-   "L": 14,
+   "L": 16,
    "T": 0,
-   "win_pct": 0.3636,
-   "h2h": "4-7-0",
-   "median": "4-7-0",
-   "allplay": "39-82-0",
-   "allplay_pct": 0.3223,
-   "exp_h2h_wins": 3.55,
-   "luck": 52.1,
-   "perf_rating": 32.3,
-   "PF": 1148.12,
-   "PA": 1290.34,
-   "PPG": 104.37,
-   "G": 11,
+   "win_pct": 0.3333,
+   "h2h": "4-8-0",
+   "median": "4-8-0",
+   "allplay": "44-88-0",
+   "allplay_pct": 0.3333,
+   "exp_h2h_wins": 4.0,
+   "luck": 50.0,
+   "perf_rating": 32.6,
+   "PF": 1261.24,
+   "PA": 1425.68,
+   "PPG": 105.1,
+   "G": 12,
    "seed": 10,
    "status": "out"
   },
   {
    "team": "PHIL",
    "W": 7,
-   "L": 15,
+   "L": 17,
    "T": 0,
-   "win_pct": 0.3182,
-   "h2h": "4-7-0",
-   "median": "3-8-0",
-   "allplay": "45-75-1",
-   "allplay_pct": 0.376,
-   "exp_h2h_wins": 4.14,
-   "luck": 49.4,
-   "perf_rating": 38.0,
-   "PF": 1239.86,
-   "PA": 1310.74,
-   "PPG": 112.71,
-   "G": 11,
+   "win_pct": 0.2917,
+   "h2h": "4-8-0",
+   "median": "3-9-0",
+   "allplay": "49-82-1",
+   "allplay_pct": 0.375,
+   "exp_h2h_wins": 4.5,
+   "luck": 47.9,
+   "perf_rating": 36.9,
+   "PF": 1345.06,
+   "PA": 1432.5,
+   "PPG": 112.09,
+   "G": 12,
    "seed": 11,
    "status": "out"
   },
   {
    "team": "VINO",
-   "W": 5,
+   "W": 7,
    "L": 17,
    "T": 0,
-   "win_pct": 0.2273,
-   "h2h": "3-8-0",
-   "median": "2-9-0",
-   "allplay": "33-88-0",
-   "allplay_pct": 0.2727,
-   "exp_h2h_wins": 3.0,
-   "luck": 50.0,
-   "perf_rating": 28.5,
-   "PF": 1134.5,
-   "PA": 1311.36,
-   "PPG": 103.14,
-   "G": 11,
+   "win_pct": 0.2917,
+   "h2h": "4-8-0",
+   "median": "3-9-0",
+   "allplay": "39-93-0",
+   "allplay_pct": 0.2955,
+   "exp_h2h_wins": 3.55,
+   "luck": 51.9,
+   "perf_rating": 30.3,
+   "PF": 1256.26,
+   "PA": 1416.56,
+   "PPG": 104.69,
+   "G": 12,
    "seed": 12,
    "status": "out"
   }
@@ -2082,6 +2080,162 @@
    "rank": 11,
    "allplay": "1-10-0",
    "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "MARZ",
+   "opp": "KARDIAN",
+   "pf": 135.34,
+   "pa": 113.12,
+   "h2h": "W",
+   "median": 117.44,
+   "vs_median": "W",
+   "rank": 5,
+   "allplay": "7-4-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "BJ",
+   "opp": "MERGY",
+   "pf": 139.12,
+   "pa": 94.82,
+   "h2h": "W",
+   "median": 117.44,
+   "vs_median": "W",
+   "rank": 4,
+   "allplay": "8-3-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "VINO",
+   "opp": "PHIL",
+   "pf": 121.76,
+   "pa": 105.2,
+   "h2h": "W",
+   "median": 117.44,
+   "vs_median": "W",
+   "rank": 6,
+   "allplay": "6-5-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "PAT ROFF",
+   "opp": "FIG",
+   "pf": 149.74,
+   "pa": 94.8,
+   "h2h": "W",
+   "median": 117.44,
+   "vs_median": "W",
+   "rank": 3,
+   "allplay": "9-2-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "ANT",
+   "opp": "MEANY",
+   "pf": 152.64,
+   "pa": 100.14,
+   "h2h": "W",
+   "median": 117.44,
+   "vs_median": "W",
+   "rank": 2,
+   "allplay": "10-1-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "GUARINO",
+   "opp": "ADAM B",
+   "pf": 95.6,
+   "pa": 156.44,
+   "h2h": "L",
+   "median": 117.44,
+   "vs_median": "L",
+   "rank": 10,
+   "allplay": "2-9-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "ADAM B",
+   "opp": "GUARINO",
+   "pf": 156.44,
+   "pa": 95.6,
+   "h2h": "W",
+   "median": 117.44,
+   "vs_median": "W",
+   "rank": 1,
+   "allplay": "11-0-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "PHIL",
+   "opp": "VINO",
+   "pf": 105.2,
+   "pa": 121.76,
+   "h2h": "L",
+   "median": 117.44,
+   "vs_median": "L",
+   "rank": 8,
+   "allplay": "4-7-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "KARDIAN",
+   "opp": "MARZ",
+   "pf": 113.12,
+   "pa": 135.34,
+   "h2h": "L",
+   "median": 117.44,
+   "vs_median": "L",
+   "rank": 7,
+   "allplay": "5-6-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "MERGY",
+   "opp": "BJ",
+   "pf": 94.82,
+   "pa": 139.12,
+   "h2h": "L",
+   "median": 117.44,
+   "vs_median": "L",
+   "rank": 11,
+   "allplay": "1-10-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "FIG",
+   "opp": "PAT ROFF",
+   "pf": 94.8,
+   "pa": 149.74,
+   "h2h": "L",
+   "median": 117.44,
+   "vs_median": "L",
+   "rank": 12,
+   "allplay": "0-11-0",
+   "playoff": false
+  },
+  {
+   "week": 12,
+   "team": "MEANY",
+   "opp": "ANT",
+   "pf": 100.14,
+   "pa": 152.64,
+   "h2h": "L",
+   "median": 117.44,
+   "vs_median": "L",
+   "rank": 9,
+   "allplay": "3-8-0",
+   "playoff": false
   }
  ],
  "categories": {
@@ -2279,14 +2433,14 @@
    },
    "PAT ROFF": {
     "raw": {
-     "Rush Yds": 3058.0,
-     "Rush TD": 31.0
+     "Rush Yds": 3256.0,
+     "Rush TD": 34.0
     },
     "pts": {
-     "Rush Yds": 305.8,
-     "Rush TD": 186.0
+     "Rush Yds": 325.6,
+     "Rush TD": 204.0
     },
-    "total": 491.8
+    "total": 529.6
    },
    "ANT": {
     "raw": {
@@ -2345,14 +2499,14 @@
    },
    "MERGY": {
     "raw": {
-     "Rush Yds": 1553.0,
-     "Rush TD": 13.0
+     "Rush Yds": 1697.0,
+     "Rush TD": 15.0
     },
     "pts": {
-     "Rush Yds": 155.3,
-     "Rush TD": 78.0
+     "Rush Yds": 169.7,
+     "Rush TD": 90.0
     },
-    "total": 233.3
+    "total": 259.7
    },
    "FIG": {
     "raw": {
@@ -2406,29 +2560,29 @@
    },
    "VINO": {
     "raw": {
-     "Receptions": 242.0,
-     "Rec Yds": 2895.0,
+     "Receptions": 248.0,
+     "Rec Yds": 2972.0,
      "Rec TD": 19.0
     },
     "pts": {
-     "Receptions": 242.0,
-     "Rec Yds": 289.5,
+     "Receptions": 248.0,
+     "Rec Yds": 297.2,
      "Rec TD": 114.0
     },
-    "total": 645.5
+    "total": 659.2
    },
    "PAT ROFF": {
     "raw": {
-     "Receptions": 266.0,
-     "Rec Yds": 2888.0,
+     "Receptions": 270.0,
+     "Rec Yds": 2910.0,
      "Rec TD": 20.0
     },
     "pts": {
-     "Receptions": 266.0,
-     "Rec Yds": 288.8,
+     "Receptions": 270.0,
+     "Rec Yds": 291.0,
      "Rec TD": 120.0
     },
-    "total": 674.8
+    "total": 681.0
    },
    "ANT": {
     "raw": {
@@ -2497,16 +2651,16 @@
    },
    "MERGY": {
     "raw": {
-     "Receptions": 304.0,
-     "Rec Yds": 3403.0,
+     "Receptions": 306.0,
+     "Rec Yds": 3416.0,
      "Rec TD": 19.0
     },
     "pts": {
-     "Receptions": 304.0,
-     "Rec Yds": 340.3,
+     "Receptions": 306.0,
+     "Rec Yds": 341.6,
      "Rec TD": 114.0
     },
-    "total": 758.3
+    "total": 761.6
    },
    "FIG": {
     "raw": {
@@ -3038,9 +3192,9 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -128.0
+     "DST Pts Allowed": 7.0
     },
-    "total": -66.0
+    "total": 69.0
    },
    "BJ": {
     "raw": {
@@ -3060,9 +3214,9 @@
      "Safety": 5.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 6.0,
-     "DST Pts Allowed": -126.0
+     "DST Pts Allowed": 13.0
     },
-    "total": -48.0
+    "total": 91.0
    },
    "VINO": {
     "raw": {
@@ -3082,9 +3236,9 @@
      "Safety": 5.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -100.0
+     "DST Pts Allowed": 8.0
     },
-    "total": -20.0
+    "total": 88.0
    },
    "PAT ROFF": {
     "raw": {
@@ -3104,9 +3258,9 @@
      "Safety": 0.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 12.0,
-     "DST Pts Allowed": -81.0
+     "DST Pts Allowed": 25.0
     },
-    "total": 18.0
+    "total": 124.0
    },
    "ANT": {
     "raw": {
@@ -3126,9 +3280,9 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -124.0
+     "DST Pts Allowed": 29.0
     },
-    "total": -48.0
+    "total": 105.0
    },
    "GUARINO": {
     "raw": {
@@ -3148,9 +3302,9 @@
      "Safety": 5.0,
      "Blocked Kick": 6.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -85.0
+     "DST Pts Allowed": 11.0
     },
-    "total": -12.0
+    "total": 84.0
    },
    "ADAM B": {
     "raw": {
@@ -3170,9 +3324,9 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -134.0
+     "DST Pts Allowed": 22.0
     },
-    "total": -74.0
+    "total": 82.0
    },
    "PHIL": {
     "raw": {
@@ -3192,9 +3346,9 @@
      "Safety": 5.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -102.0
+     "DST Pts Allowed": 3.0
     },
-    "total": -44.0
+    "total": 61.0
    },
    "KARDIAN": {
     "raw": {
@@ -3214,31 +3368,31 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -101.0
+     "DST Pts Allowed": 12.0
     },
-    "total": -30.0
+    "total": 83.0
    },
    "MERGY": {
     "raw": {
-     "Sacks": 40.0,
+     "Sacks": 42.0,
      "Def INT": 6.0,
-     "Fum Rec": 6.0,
+     "Fum Rec": 7.0,
      "Def TD": 0.0,
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 40.0,
+     "Sacks": 42.0,
      "Def INT": 12.0,
-     "Fum Rec": 12.0,
+     "Fum Rec": 14.0,
      "Def TD": 0.0,
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -38.0
+     "DST Pts Allowed": 23.0
     },
-    "total": 26.0
+    "total": 91.0
    },
    "FIG": {
     "raw": {
@@ -3258,9 +3412,9 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -67.0
+     "DST Pts Allowed": 28.0
     },
-    "total": -18.0
+    "total": 77.0
    },
    "MEANY": {
     "raw": {
@@ -3280,9 +3434,9 @@
      "Safety": 0.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -84.0
+     "DST Pts Allowed": 16.0
     },
-    "total": -31.0
+    "total": 69.0
    }
   }
  },
@@ -3293,7 +3447,7 @@
    "WR": 475.2,
    "TE": 139.2,
    "K": 99.0,
-   "DEF": -66.0
+   "DEF": 69.0
   },
   "BJ": {
    "QB": 206.52,
@@ -3301,23 +3455,23 @@
    "WR": 441.6,
    "TE": 162.2,
    "K": 93.0,
-   "DEF": -48.0
+   "DEF": 91.0
   },
   "VINO": {
    "QB": 182.56,
    "RB": 327.8,
-   "WR": 381.2,
+   "WR": 394.9,
    "TE": 149.0,
    "K": 114.0,
-   "DEF": -20.0
+   "DEF": 88.0
   },
   "PAT ROFF": {
    "QB": 237.86,
-   "RB": 564.28,
+   "RB": 608.28,
    "WR": 354.5,
    "TE": 205.0,
    "K": 129.0,
-   "DEF": 18.0
+   "DEF": 124.0
   },
   "ANT": {
    "QB": 219.68,
@@ -3325,7 +3479,7 @@
    "WR": 504.4,
    "TE": 113.0,
    "K": 115.0,
-   "DEF": -48.0
+   "DEF": 105.0
   },
   "GUARINO": {
    "QB": 175.62,
@@ -3333,7 +3487,7 @@
    "WR": 430.2,
    "TE": 88.0,
    "K": 141.0,
-   "DEF": -12.0
+   "DEF": 84.0
   },
   "ADAM B": {
    "QB": 263.3,
@@ -3341,7 +3495,7 @@
    "WR": 488.1,
    "TE": 165.0,
    "K": 124.0,
-   "DEF": -74.0
+   "DEF": 82.0
   },
   "PHIL": {
    "QB": 239.18,
@@ -3349,7 +3503,7 @@
    "WR": 401.28,
    "TE": 99.6,
    "K": 89.0,
-   "DEF": -44.0
+   "DEF": 61.0
   },
   "KARDIAN": {
    "QB": 177.28,
@@ -3357,15 +3511,15 @@
    "WR": 497.16,
    "TE": 110.7,
    "K": 97.0,
-   "DEF": -30.0
+   "DEF": 83.0
   },
   "MERGY": {
    "QB": 226.6,
-   "RB": 300.5,
+   "RB": 330.2,
    "WR": 450.2,
    "TE": 207.5,
    "K": 135.0,
-   "DEF": 26.0
+   "DEF": 91.0
   },
   "FIG": {
    "QB": 202.9,
@@ -3373,7 +3527,7 @@
    "WR": 529.0,
    "TE": 98.9,
    "K": 124.0,
-   "DEF": -18.0
+   "DEF": 77.0
   },
   "MEANY": {
    "QB": 281.82,
@@ -3381,7 +3535,7 @@
    "WR": 355.9,
    "TE": 136.5,
    "K": 77.0,
-   "DEF": -31.0
+   "DEF": 69.0
   }
  },
  "players": [
@@ -3702,6 +3856,63 @@
     "Receptions": 77.0,
     "Rec Yds": 93.8,
     "Rec TD": 48.0
+   }
+  },
+  {
+   "owner": "PAT ROFF",
+   "player": "Chuba Hubbard",
+   "nfl": "CAR",
+   "pos": "RB",
+   "gp": 9,
+   "points": 212.7,
+   "stats": {
+    "2-Pt Conv": 1.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 927.0,
+    "Rush TD": 11.0,
+    "Receptions": 30.0,
+    "Rec Yds": 220.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 92.7,
+    "Rush TD": 66.0,
+    "Receptions": 30.0,
+    "Rec Yds": 22.0,
+    "2-Pt Conv": 2.0
+   }
+  },
+  {
+   "owner": "MERGY",
+   "player": "Bucky Irving",
+   "nfl": "TB",
+   "pos": "RB",
+   "gp": 11,
+   "points": 207.8,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 1037.0,
+    "Rush TD": 10.0,
+    "Receptions": 27.0,
+    "Rec Yds": 151.0,
+    "Rec TD": 1.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 103.7,
+    "Rush TD": 60.0,
+    "Receptions": 27.0,
+    "Rec Yds": 15.1,
+    "Rec TD": 6.0,
+    "Fumbles Lost": -4.0
    }
   },
   {
@@ -4036,35 +4247,6 @@
    }
   },
   {
-   "owner": "MERGY",
-   "player": "Bucky Irving",
-   "nfl": "TB",
-   "pos": "RB",
-   "gp": 10,
-   "points": 178.1,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 893.0,
-    "Rush TD": 8.0,
-    "Receptions": 25.0,
-    "Rec Yds": 138.0,
-    "Rec TD": 1.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 89.3,
-    "Rush TD": 48.0,
-    "Receptions": 25.0,
-    "Rec Yds": 13.8,
-    "Rec TD": 6.0,
-    "Fumbles Lost": -4.0
-   }
-  },
-  {
    "owner": "FIG",
    "player": "Zay Flowers",
    "nfl": "BAL",
@@ -4182,34 +4364,6 @@
    }
   },
   {
-   "owner": "PAT ROFF",
-   "player": "Chuba Hubbard",
-   "nfl": "CAR",
-   "pos": "RB",
-   "gp": 8,
-   "points": 168.7,
-   "stats": {
-    "2-Pt Conv": 1.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 729.0,
-    "Rush TD": 8.0,
-    "Receptions": 26.0,
-    "Rec Yds": 198.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 72.9,
-    "Rush TD": 48.0,
-    "Receptions": 26.0,
-    "Rec Yds": 19.8,
-    "2-Pt Conv": 2.0
-   }
-  },
-  {
    "owner": "ADAM B",
    "player": "Christian Watson",
    "nfl": "GB",
@@ -4290,6 +4444,33 @@
     "Rec Yds": 26.7,
     "Rec TD": 6.0,
     "Fumbles Lost": -4.0
+   }
+  },
+  {
+   "owner": "VINO",
+   "player": "Tetairoa McMillan",
+   "nfl": "CAR",
+   "pos": "WR",
+   "gp": 11,
+   "points": 163.8,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 61.0,
+    "Rec Yds": 808.0,
+    "Rec TD": 4.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Receptions": 61.0,
+    "Rec Yds": 80.8,
+    "Rec TD": 24.0,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -4484,33 +4665,6 @@
     "Receptions": 63.0,
     "Rec Yds": 75.5,
     "Rec TD": 18.0,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "VINO",
-   "player": "Tetairoa McMillan",
-   "nfl": "CAR",
-   "pos": "WR",
-   "gp": 10,
-   "points": 150.1,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 55.0,
-    "Rec Yds": 731.0,
-    "Rec TD": 4.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Receptions": 55.0,
-    "Rec Yds": 73.1,
-    "Rec TD": 24.0,
     "Fumbles Lost": -2.0
    }
   },
@@ -9959,6 +10113,27 @@
    "owner": "MERGY",
    "player": "Panthers",
    "nfl": "CAR",
+   "pos": "DEF",
+   "gp": 1,
+   "points": 4.0,
+   "stats": {
+    "Blocked Kick": 0.0,
+    "Sacks": 2.0,
+    "Safety": 0.0,
+    "Def INT": 0.0,
+    "Fum Rec": 1.0,
+    "Def TD": 0.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 2.0,
+    "Fum Rec": 2.0
+   }
+  },
+  {
+   "owner": "MERGY",
+   "player": "Buccaneers",
+   "nfl": "TB",
    "pos": "DEF",
    "gp": 1,
    "points": 4.0,

@@ -1,20 +1,20 @@
-# TTTR Reconciliation: LIVE
-Updated 2026-12-01 00:15 UTC | Weeks entered: 11
+# TTTR Reconciliation: PASS
+Updated 2026-12-01 15:54 UTC | Weeks entered: 12
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
-| MARZ | 1387.18 | 1515.52 | -128 | 12 | PENDING |
-| BJ | 1276.30 | 1402.42 | -126 | 12 | PENDING |
-| VINO | 1134.50 | 1234.56 | -100 | 12 | PENDING |
-| PAT ROFF | 1508.90 | 1589.64 | -81 | 12 | PENDING |
-| ANT | 1341.04 | 1464.68 | -124 | 12 | PENDING |
-| GUARINO | 1229.02 | 1313.62 | -85 | 12 | PENDING |
-| ADAM B | 1445.16 | 1579.60 | -134 | 12 | PENDING |
-| PHIL | 1239.86 | 1342.06 | -102 | 12 | PENDING |
-| KARDIAN | 1148.12 | 1249.24 | -101 | 12 | PENDING |
-| MERGY | 1345.68 | 1383.80 | -38 | 11 | PENDING |
-| FIG | 1281.10 | 1347.90 | -67 | 12 | PENDING |
-| MEANY | 1190.38 | 1274.52 | -84 | 12 | PENDING |
+| MARZ | 1522.52 | 1515.52 | 7 | 12 | PASS |
+| BJ | 1415.42 | 1402.42 | 13 | 12 | PASS |
+| VINO | 1256.26 | 1248.26 | 8 | 12 | PASS |
+| PAT ROFF | 1658.64 | 1633.64 | 25 | 12 | PASS |
+| ANT | 1493.68 | 1464.68 | 29 | 12 | PASS |
+| GUARINO | 1324.62 | 1313.62 | 11 | 12 | PASS |
+| ADAM B | 1601.60 | 1579.60 | 22 | 12 | PASS |
+| PHIL | 1345.06 | 1342.06 | 3 | 12 | PASS |
+| KARDIAN | 1261.24 | 1249.24 | 12 | 12 | PASS |
+| MERGY | 1440.50 | 1417.50 | 23 | 12 | PASS |
+| FIG | 1375.90 | 1347.90 | 28 | 12 | PASS |
+| MEANY | 1290.52 | 1274.52 | 16 | 12 | PASS |
 
 ## Flags
-- Game log shows 12 games but Weekly Scores has 11 weeks. Week in progress; reconciliation will settle once scores are entered.
+- None
