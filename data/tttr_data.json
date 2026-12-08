@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-08 15:45 UTC",
+ "updated": "2026-12-08 22:33 UTC",
  "weeks_entered": 13,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -7014,7 +7014,7 @@
   },
   {
    "owner": "PHIL",
-   "player": "Chicago",
+   "player": "Bears",
    "nfl": "CHI",
    "pos": "DEF",
    "gp": 4,
@@ -8760,7 +8760,7 @@
   },
   {
    "owner": "PHIL",
-   "player": "Philadelphia",
+   "player": "Eagles",
    "nfl": "PHI",
    "pos": "DEF",
    "gp": 5,
@@ -9545,7 +9545,7 @@
   },
   {
    "owner": "PHIL",
-   "player": "Carolina",
+   "player": "Panthers",
    "nfl": "CAR",
    "pos": "DEF",
    "gp": 3,
@@ -10725,7 +10725,7 @@
   },
   {
    "owner": "PHIL",
-   "player": "Cincinnati",
+   "player": "Bengals",
    "nfl": "CIN",
    "pos": "DEF",
    "gp": 1,
