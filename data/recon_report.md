@@ -1,5 +1,5 @@
 # TTTR Reconciliation: FAIL
-Updated 2026-12-12 04:25 UTC | Weeks entered: 13
+Updated 2026-12-13 03:08 UTC | Weeks entered: 13
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
