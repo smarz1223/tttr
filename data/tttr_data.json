@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-16 05:09 UTC",
+ "updated": "2026-12-16 20:23 UTC",
  "weeks_entered": 14,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -6425,7 +6425,7 @@
   },
   {
    "owner": "BJ",
-   "player": "Ollie Gordon IID",
+   "player": "Ollie Gordon IIQ",
    "nfl": "MIA",
    "pos": "RB",
    "gp": 6,
@@ -6452,7 +6452,7 @@
   },
   {
    "owner": "GUARINO",
-   "player": "Houston",
+   "player": "Texans",
    "nfl": "HOU",
    "pos": "DEF",
    "gp": 13,
@@ -8792,7 +8792,7 @@
   },
   {
    "owner": "ADAM B",
-   "player": "Baltimore",
+   "player": "Ravens",
    "nfl": "BAL",
    "pos": "DEF",
    "gp": 4,
@@ -9065,7 +9065,7 @@
   },
   {
    "owner": "ADAM B",
-   "player": "Detroit",
+   "player": "Lions",
    "nfl": "DET",
    "pos": "DEF",
    "gp": 3,
@@ -9558,7 +9558,7 @@
   },
   {
    "owner": "ADAM B",
-   "player": "Green Bay",
+   "player": "Packers",
    "nfl": "GB",
    "pos": "DEF",
    "gp": 1,
@@ -9824,7 +9824,7 @@
   },
   {
    "owner": "ADAM B",
-   "player": "Jacksonville",
+   "player": "Jaguars",
    "nfl": "JAX",
    "pos": "DEF",
    "gp": 1,
@@ -9846,7 +9846,7 @@
   },
   {
    "owner": "ADAM B",
-   "player": "New York",
+   "player": "Jets",
    "nfl": "NYJ",
    "pos": "DEF",
    "gp": 1,
@@ -10269,7 +10269,7 @@
   },
   {
    "owner": "GUARINO",
-   "player": "New England",
+   "player": "Patriots",
    "nfl": "NE",
    "pos": "DEF",
    "gp": 1,
@@ -10408,7 +10408,7 @@
   },
   {
    "owner": "ADAM B",
-   "player": "San Francisco",
+   "player": "49ers",
    "nfl": "SF",
    "pos": "DEF",
    "gp": 2,
@@ -10567,7 +10567,7 @@
   },
   {
    "owner": "ADAM B",
-   "player": "Tennessee",
+   "player": "Titans",
    "nfl": "TEN",
    "pos": "DEF",
    "gp": 1,
