@@ -1,5 +1,5 @@
 # TTTR Reconciliation: STALE
-Updated 2026-12-16 20:23 UTC | Weeks entered: 14
+Updated 2026-12-17 17:17 UTC | Weeks entered: 14
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
