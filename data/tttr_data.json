@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-17 17:17 UTC",
+ "updated": "2026-12-18 16:52 UTC",
  "weeks_entered": 14,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -22,7 +22,7 @@
   "FIG",
   "MEANY"
  ],
- "recon_status": "STALE",
+ "recon_status": "FAIL",
  "recon": [
   {
    "team": "MARZ",
@@ -35,10 +35,10 @@
   {
    "team": "BJ",
    "weekly_total": 1642.56,
-   "calculated": 1625.56,
-   "dst_pts_allowed": 17,
+   "calculated": 1647.96,
+   "dst_pts_allowed": -5,
    "dst_games": 14,
-   "check": "PASS"
+   "check": "FAIL"
   },
   {
    "team": "VINO",
@@ -51,18 +51,18 @@
   {
    "team": "PAT ROFF",
    "weekly_total": 1942.64,
-   "calculated": 1912.64,
-   "dst_pts_allowed": 30,
+   "calculated": 1935.22,
+   "dst_pts_allowed": 7,
    "dst_games": 14,
-   "check": "PASS"
+   "check": "FAIL"
   },
   {
    "team": "ANT",
    "weekly_total": 1681.86,
-   "calculated": 1656.86,
-   "dst_pts_allowed": 25,
+   "calculated": 1672.46,
+   "dst_pts_allowed": 9,
    "dst_games": 14,
-   "check": "PASS"
+   "check": "FAIL"
   },
   {
    "team": "GUARINO",
@@ -75,10 +75,10 @@
   {
    "team": "ADAM B",
    "weekly_total": 1859.06,
-   "calculated": 1836.06,
-   "dst_pts_allowed": 23,
+   "calculated": 1864.26,
+   "dst_pts_allowed": -5,
    "dst_games": 13,
-   "check": "PASS"
+   "check": "FAIL"
   },
   {
    "team": "PHIL",
@@ -91,9 +91,9 @@
   {
    "team": "KARDIAN",
    "weekly_total": 1464.98,
-   "calculated": 1448.98,
-   "dst_pts_allowed": 16,
-   "dst_games": 14,
+   "calculated": 1463.98,
+   "dst_pts_allowed": 1,
+   "dst_games": 15,
    "check": "PASS"
   },
   {
@@ -115,14 +115,18 @@
   {
    "team": "MEANY",
    "weekly_total": 1535.74,
-   "calculated": 1515.74,
-   "dst_pts_allowed": 20,
+   "calculated": 1520.04,
+   "dst_pts_allowed": 16,
    "dst_games": 14,
-   "check": "PASS"
+   "check": "FAIL"
   }
  ],
  "flags": [
-  "Game log shows only 13 games but Weekly Scores has 14 weeks. IMPORTHTML may not have refreshed."
+  "BJ: residual -5.40 is not a valid DST points-allowed total for 14 DST games",
+  "PAT ROFF: residual 7.42 is not a valid DST points-allowed total for 14 DST games",
+  "ANT: residual 9.40 is not a valid DST points-allowed total for 14 DST games",
+  "ADAM B: residual -5.20 is not a valid DST points-allowed total for 13 DST games",
+  "MEANY: residual 15.70 is not a valid DST points-allowed total for 14 DST games"
  ],
  "standings": [
   {
@@ -2595,16 +2599,16 @@
    },
    "PAT ROFF": {
     "raw": {
-     "Pass Yds": 3451.0,
-     "Pass TD": 30.0,
-     "Pass INT": 7.0
+     "Pass Yds": 3778.0,
+     "Pass TD": 33.0,
+     "Pass INT": 8.0
     },
     "pts": {
-     "Pass Yds": 138.04,
-     "Pass TD": 120.0,
-     "Pass INT": -14.0
+     "Pass Yds": 151.12,
+     "Pass TD": 132.0,
+     "Pass INT": -16.0
     },
-    "total": 244.04
+    "total": 267.12
    },
    "ANT": {
     "raw": {
@@ -2725,14 +2729,14 @@
    },
    "BJ": {
     "raw": {
-     "Rush Yds": 2134.0,
+     "Rush Yds": 2178.0,
      "Rush TD": 21.0
     },
     "pts": {
-     "Rush Yds": 213.4,
+     "Rush Yds": 217.8,
      "Rush TD": 126.0
     },
-    "total": 339.4
+    "total": 343.8
    },
    "VINO": {
     "raw": {
@@ -2747,14 +2751,14 @@
    },
    "PAT ROFF": {
     "raw": {
-     "Rush Yds": 3694.0,
+     "Rush Yds": 3709.0,
      "Rush TD": 40.0
     },
     "pts": {
-     "Rush Yds": 369.4,
+     "Rush Yds": 370.9,
      "Rush TD": 240.0
     },
-    "total": 609.4
+    "total": 610.9
    },
    "ANT": {
     "raw": {
@@ -2780,14 +2784,14 @@
    },
    "ADAM B": {
     "raw": {
-     "Rush Yds": 1854.0,
+     "Rush Yds": 1893.0,
      "Rush TD": 17.0
     },
     "pts": {
-     "Rush Yds": 185.4,
+     "Rush Yds": 189.3,
      "Rush TD": 102.0
     },
-    "total": 287.4
+    "total": 291.3
    },
    "PHIL": {
     "raw": {
@@ -2861,16 +2865,16 @@
    },
    "BJ": {
     "raw": {
-     "Receptions": 324.0,
-     "Rec Yds": 3610.0,
-     "Rec TD": 30.0
+     "Receptions": 332.0,
+     "Rec Yds": 3670.0,
+     "Rec TD": 31.0
     },
     "pts": {
-     "Receptions": 324.0,
-     "Rec Yds": 361.0,
-     "Rec TD": 180.0
+     "Receptions": 332.0,
+     "Rec Yds": 367.0,
+     "Rec TD": 186.0
     },
-    "total": 865.0
+    "total": 885.0
    },
    "VINO": {
     "raw": {
@@ -2900,16 +2904,16 @@
    },
    "ANT": {
     "raw": {
-     "Receptions": 328.0,
-     "Rec Yds": 3631.0,
+     "Receptions": 333.0,
+     "Rec Yds": 3737.0,
      "Rec TD": 22.0
     },
     "pts": {
-     "Receptions": 328.0,
-     "Rec Yds": 363.1,
+     "Receptions": 333.0,
+     "Rec Yds": 373.7,
      "Rec TD": 132.0
     },
-    "total": 823.1
+    "total": 838.7
    },
    "GUARINO": {
     "raw": {
@@ -2926,16 +2930,16 @@
    },
    "ADAM B": {
     "raw": {
-     "Receptions": 369.0,
-     "Rec Yds": 4649.0,
-     "Rec TD": 42.0
+     "Receptions": 376.0,
+     "Rec Yds": 4762.0,
+     "Rec TD": 43.0
     },
     "pts": {
-     "Receptions": 369.0,
-     "Rec Yds": 464.9,
-     "Rec TD": 252.0
+     "Receptions": 376.0,
+     "Rec Yds": 476.2,
+     "Rec TD": 258.0
     },
-    "total": 1085.9
+    "total": 1110.2
    },
    "PHIL": {
     "raw": {
@@ -2991,16 +2995,16 @@
    },
    "MEANY": {
     "raw": {
-     "Receptions": 297.0,
-     "Rec Yds": 3730.0,
+     "Receptions": 300.0,
+     "Rec Yds": 3763.0,
      "Rec TD": 16.0
     },
     "pts": {
-     "Receptions": 297.0,
-     "Rec Yds": 373.0,
+     "Receptions": 300.0,
+     "Rec Yds": 376.3,
      "Rec TD": 96.0
     },
-    "total": 766.0
+    "total": 772.3
    }
   },
   "Misc Offense": {
@@ -3021,14 +3025,14 @@
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 3.0,
-     "Fumbles Lost": 5.0
+     "Fumbles Lost": 6.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 6.0,
-     "Fumbles Lost": -10.0
+     "Fumbles Lost": -12.0
     },
-    "total": -4.0
+    "total": -6.0
    },
    "VINO": {
     "raw": {
@@ -3047,14 +3051,14 @@
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 5.0,
-     "Fumbles Lost": 7.0
+     "Fumbles Lost": 8.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 10.0,
-     "Fumbles Lost": -14.0
+     "Fumbles Lost": -16.0
     },
-    "total": -4.0
+    "total": -6.0
    },
    "ANT": {
     "raw": {
@@ -3151,14 +3155,14 @@
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 1.0,
-     "Fumbles Lost": 8.0
+     "Fumbles Lost": 9.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 2.0,
-     "Fumbles Lost": -16.0
+     "Fumbles Lost": -18.0
     },
-    "total": -14.0
+    "total": -16.0
    }
   },
   "Kicking": {
@@ -3381,29 +3385,29 @@
    "KARDIAN": {
     "raw": {
      "FG 0-19": 0.0,
-     "FG 20-29": 7.0,
+     "FG 20-29": 8.0,
      "FG 30-39": 5.0,
      "FG 40-49": 3.0,
      "FG 50+": 6.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 1.0,
-     "PAT": 41.0,
+     "PAT": 45.0,
      "PAT Miss": 1.0
     },
     "pts": {
      "FG 0-19": 0.0,
-     "FG 20-29": 21.0,
+     "FG 20-29": 24.0,
      "FG 30-39": 15.0,
      "FG 40-49": 12.0,
      "FG 50+": 30.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": -1.0,
-     "PAT": 41.0,
+     "PAT": 45.0,
      "PAT Miss": -1.0
     },
-    "total": 117.0
+    "total": 124.0
    },
    "MERGY": {
     "raw": {
@@ -3528,9 +3532,9 @@
      "Safety": 5.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 6.0,
-     "DST Pts Allowed": 17.0
+     "DST Pts Allowed": -5.0
     },
-    "total": 104.0
+    "total": 82.0
    },
    "VINO": {
     "raw": {
@@ -3572,9 +3576,9 @@
      "Safety": 0.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 12.0,
-     "DST Pts Allowed": 30.0
+     "DST Pts Allowed": 7.0
     },
-    "total": 139.0
+    "total": 116.0
    },
    "ANT": {
     "raw": {
@@ -3594,9 +3598,9 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 25.0
+     "DST Pts Allowed": 9.0
     },
-    "total": 121.0
+    "total": 105.0
    },
    "GUARINO": {
     "raw": {
@@ -3638,9 +3642,9 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 23.0
+     "DST Pts Allowed": -5.0
     },
-    "total": 93.0
+    "total": 65.0
    },
    "PHIL": {
     "raw": {
@@ -3666,25 +3670,25 @@
    },
    "KARDIAN": {
     "raw": {
-     "Sacks": 34.0,
+     "Sacks": 38.0,
      "Def INT": 11.0,
-     "Fum Rec": 11.0,
+     "Fum Rec": 13.0,
      "Def TD": 1.0,
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 34.0,
+     "Sacks": 38.0,
      "Def INT": 22.0,
-     "Fum Rec": 22.0,
+     "Fum Rec": 26.0,
      "Def TD": 6.0,
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 16.0
+     "DST Pts Allowed": 1.0
     },
-    "total": 100.0
+    "total": 93.0
    },
    "MERGY": {
     "raw": {
@@ -3748,9 +3752,9 @@
      "Safety": 0.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 20.0
+     "DST Pts Allowed": 16.0
     },
-    "total": 82.0
+    "total": 78.0
    }
   }
  },
@@ -3765,11 +3769,11 @@
   },
   "BJ": {
    "QB": 259.56,
-   "RB": 489.2,
+   "RB": 497.8,
    "WR": 491.8,
-   "TE": 188.0,
+   "TE": 201.8,
    "K": 110.0,
-   "DEF": 104.0
+   "DEF": 82.0
   },
   "VINO": {
    "QB": 222.14,
@@ -3780,20 +3784,20 @@
    "DEF": 97.0
   },
   "PAT ROFF": {
-   "QB": 286.66,
+   "QB": 309.24,
    "RB": 710.58,
    "WR": 409.6,
    "TE": 247.8,
    "K": 149.0,
-   "DEF": 139.0
+   "DEF": 116.0
   },
   "ANT": {
    "QB": 244.76,
    "RB": 486.9,
-   "WR": 570.8,
+   "WR": 586.4,
    "TE": 123.4,
    "K": 135.0,
-   "DEF": 121.0
+   "DEF": 105.0
   },
   "GUARINO": {
    "QB": 224.0,
@@ -3805,11 +3809,11 @@
   },
   "ADAM B": {
    "QB": 292.66,
-   "RB": 546.9,
+   "RB": 575.1,
    "WR": 580.2,
    "TE": 203.3,
    "K": 143.0,
-   "DEF": 93.0
+   "DEF": 65.0
   },
   "PHIL": {
    "QB": 277.22,
@@ -3824,8 +3828,8 @@
    "RB": 335.5,
    "WR": 581.46,
    "TE": 118.1,
-   "K": 117.0,
-   "DEF": 100.0
+   "K": 124.0,
+   "DEF": 93.0
   },
   "MERGY": {
    "QB": 244.36,
@@ -3846,10 +3850,10 @@
   "MEANY": {
    "QB": 306.74,
    "RB": 432.8,
-   "WR": 450.1,
+   "WR": 454.4,
    "TE": 164.1,
    "K": 100.0,
-   "DEF": 82.0
+   "DEF": 78.0
   }
  },
  "players": [
@@ -3908,6 +3912,66 @@
     "Receptions": 95.0,
     "Rec Yds": 154.8,
     "Rec TD": 84.0
+   }
+  },
+  {
+   "owner": "ADAM B",
+   "player": "Christian McCaffrey",
+   "nfl": "SF",
+   "pos": "RB",
+   "gp": 14,
+   "points": 312.9,
+   "stats": {
+    "2-Pt Conv": 1.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 826.0,
+    "Rush TD": 11.0,
+    "Receptions": 62.0,
+    "Rec Yds": 663.0,
+    "Rec TD": 6.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 82.6,
+    "Rush TD": 66.0,
+    "Receptions": 62.0,
+    "Rec Yds": 66.3,
+    "Rec TD": 36.0,
+    "2-Pt Conv": 2.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "PAT ROFF",
+   "player": "Brock Purdy",
+   "nfl": "SF",
+   "pos": "QB",
+   "gp": 13,
+   "points": 296.54,
+   "stats": {
+    "2-Pt Conv": 2.0,
+    "Pass Yds": 3476.0,
+    "Pass TD": 32.0,
+    "Pass INT": 6.0,
+    "Rush Yds": 275.0,
+    "Rush TD": 2.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 139.04,
+    "Pass TD": 128.0,
+    "Pass INT": -12.0,
+    "Rush Yds": 27.5,
+    "Rush TD": 12.0,
+    "2-Pt Conv": 4.0,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -3998,65 +4062,6 @@
     "Rec TD": 60.0,
     "2-Pt Conv": 2.0,
     "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Christian McCaffrey",
-   "nfl": "SF",
-   "pos": "RB",
-   "gp": 13,
-   "points": 284.7,
-   "stats": {
-    "2-Pt Conv": 1.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 787.0,
-    "Rush TD": 11.0,
-    "Receptions": 55.0,
-    "Rec Yds": 550.0,
-    "Rec TD": 5.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 78.7,
-    "Rush TD": 66.0,
-    "Receptions": 55.0,
-    "Rec Yds": 55.0,
-    "Rec TD": 30.0,
-    "2-Pt Conv": 2.0,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "PAT ROFF",
-   "player": "Brock Purdy",
-   "nfl": "SF",
-   "pos": "QB",
-   "gp": 12,
-   "points": 273.96,
-   "stats": {
-    "2-Pt Conv": 2.0,
-    "Pass Yds": 3149.0,
-    "Pass TD": 29.0,
-    "Pass INT": 5.0,
-    "Rush Yds": 260.0,
-    "Rush TD": 2.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 125.96,
-    "Pass TD": 116.0,
-    "Pass INT": -10.0,
-    "Rush Yds": 26.0,
-    "Rush TD": 12.0,
-    "2-Pt Conv": 4.0
    }
   },
   {
@@ -4622,6 +4627,33 @@
    }
   },
   {
+   "owner": "BJ",
+   "player": "George Kittle",
+   "nfl": "SF",
+   "pos": "TE",
+   "gp": 14,
+   "points": 199.2,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 59.0,
+    "Rec Yds": 762.0,
+    "Rec TD": 11.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Receptions": 59.0,
+    "Rec Yds": 76.2,
+    "Rec TD": 66.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
    "owner": "ANT",
    "player": "D'Andre Swift",
    "nfl": "CHI",
@@ -4815,33 +4847,6 @@
     "Rush Yds": 18.9,
     "Rush TD": 12.0,
     "2-Pt Conv": 2.0
-   }
-  },
-  {
-   "owner": "BJ",
-   "player": "George Kittle",
-   "nfl": "SF",
-   "pos": "TE",
-   "gp": 13,
-   "points": 185.4,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 55.0,
-    "Rec Yds": 724.0,
-    "Rec TD": 10.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Receptions": 55.0,
-    "Rec Yds": 72.4,
-    "Rec TD": 60.0,
-    "Fumbles Lost": -2.0
    }
   },
   {
@@ -5356,6 +5361,33 @@
    }
   },
   {
+   "owner": "ANT",
+   "player": "Mike Evans",
+   "nfl": "SF",
+   "pos": "WR",
+   "gp": 11,
+   "points": 145.6,
+   "stats": {
+    "2-Pt Conv": 1.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 45.0,
+    "Rec Yds": 746.0,
+    "Rec TD": 4.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 45.0,
+    "Rec Yds": 74.6,
+    "Rec TD": 24.0,
+    "2-Pt Conv": 2.0
+   }
+  },
+  {
    "owner": "ADAM B",
    "player": "Ka'imi Fairbairn",
    "nfl": "HOU",
@@ -5516,33 +5548,6 @@
     "Receptions": 49.0,
     "Rec Yds": 57.2,
     "Rec TD": 24.0
-   }
-  },
-  {
-   "owner": "ANT",
-   "player": "Mike Evans",
-   "nfl": "SF",
-   "pos": "WR",
-   "gp": 10,
-   "points": 130.0,
-   "stats": {
-    "2-Pt Conv": 1.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 40.0,
-    "Rec Yds": 640.0,
-    "Rec TD": 4.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 40.0,
-    "Rec Yds": 64.0,
-    "Rec TD": 24.0,
-    "2-Pt Conv": 2.0
    }
   },
   {
@@ -6123,6 +6128,33 @@
    }
   },
   {
+   "owner": "MEANY",
+   "player": "Ladd McConkey",
+   "nfl": "LAC",
+   "pos": "WR",
+   "gp": 8,
+   "points": 88.4,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 31.0,
+    "Rec Yds": 474.0,
+    "Rec TD": 2.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Receptions": 31.0,
+    "Rec Yds": 47.4,
+    "Rec TD": 12.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
    "owner": "MARZ",
    "player": "Spencer Shrader",
    "nfl": "IND",
@@ -6231,32 +6263,6 @@
    }
   },
   {
-   "owner": "MEANY",
-   "player": "Ladd McConkey",
-   "nfl": "LAC",
-   "pos": "WR",
-   "gp": 7,
-   "points": 84.1,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 28.0,
-    "Rec Yds": 441.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 28.0,
-    "Rec Yds": 44.1,
-    "Rec TD": 12.0
-   }
-  },
-  {
    "owner": "FIG",
    "player": "Chris Boswell",
    "nfl": "PIT",
@@ -6308,6 +6314,34 @@
     "Receptions": 29.0,
     "Rec Yds": 38.2,
     "Rec TD": 12.0
+   }
+  },
+  {
+   "owner": "BJ",
+   "player": "Omarion Hampton",
+   "nfl": "LAC",
+   "pos": "RB",
+   "gp": 8,
+   "points": 81.4,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 472.0,
+    "Rush TD": 4.0,
+    "Receptions": 10.0,
+    "Rec Yds": 62.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 3.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 47.2,
+    "Rush TD": 24.0,
+    "Receptions": 10.0,
+    "Rec Yds": 6.2,
+    "Fumbles Lost": -6.0
    }
   },
   {
@@ -6472,34 +6506,6 @@
     "Fum Rec": 8.0,
     "Safety": 5.0,
     "Blocked Kick": 8.0
-   }
-  },
-  {
-   "owner": "BJ",
-   "player": "Omarion Hampton",
-   "nfl": "LAC",
-   "pos": "RB",
-   "gp": 7,
-   "points": 72.8,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 428.0,
-    "Rush TD": 4.0,
-    "Receptions": 6.0,
-    "Rec Yds": 40.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 42.8,
-    "Rush TD": 24.0,
-    "Receptions": 6.0,
-    "Rec Yds": 4.0,
-    "Fumbles Lost": -4.0
    }
   },
   {
@@ -6999,6 +7005,34 @@
    }
   },
   {
+   "owner": "KARDIAN",
+   "player": "Eddy Pineiro",
+   "nfl": "SF",
+   "pos": "K",
+   "gp": 7,
+   "points": 56.0,
+   "stats": {
+    "FG 0-19": 0.0,
+    "FG 20-29": 4.0,
+    "FG 30-39": 3.0,
+    "FG 40-49": 1.0,
+    "FG 50+": 1.0,
+    "FG Miss 0-19": 0.0,
+    "FG Miss 20-29": 0.0,
+    "FG Miss 30-39": 0.0,
+    "PAT": 27.0,
+    "PAT Miss": 1.0
+   },
+   "pts_by_cat": {
+    "FG 20-29": 12.0,
+    "FG 30-39": 9.0,
+    "FG 40-49": 4.0,
+    "FG 50+": 5.0,
+    "PAT": 27.0,
+    "PAT Miss": -1.0
+   }
+  },
+  {
    "owner": "MARZ",
    "player": "Alvin Kamara",
    "nfl": "NO",
@@ -7074,34 +7108,6 @@
     "Pass INT": -4.0,
     "Rush Yds": 0.4,
     "2-Pt Conv": 2.0
-   }
-  },
-  {
-   "owner": "KARDIAN",
-   "player": "Eddy Pineiro",
-   "nfl": "SF",
-   "pos": "K",
-   "gp": 6,
-   "points": 49.0,
-   "stats": {
-    "FG 0-19": 0.0,
-    "FG 20-29": 3.0,
-    "FG 30-39": 3.0,
-    "FG 40-49": 1.0,
-    "FG 50+": 1.0,
-    "FG Miss 0-19": 0.0,
-    "FG Miss 20-29": 0.0,
-    "FG Miss 30-39": 0.0,
-    "PAT": 23.0,
-    "PAT Miss": 1.0
-   },
-   "pts_by_cat": {
-    "FG 20-29": 9.0,
-    "FG 30-39": 9.0,
-    "FG 40-49": 4.0,
-    "FG 50+": 5.0,
-    "PAT": 23.0,
-    "PAT Miss": -1.0
    }
   },
   {
@@ -7236,6 +7242,29 @@
     "FG 50+": 15.0,
     "PAT": 14.0,
     "PAT Miss": -2.0
+   }
+  },
+  {
+   "owner": "KARDIAN",
+   "player": "49ers",
+   "nfl": "SF",
+   "pos": "DEF",
+   "gp": 5,
+   "points": 45.0,
+   "stats": {
+    "Blocked Kick": 0.0,
+    "Sacks": 19.0,
+    "Safety": 0.0,
+    "Def INT": 7.0,
+    "Fum Rec": 3.0,
+    "Def TD": 1.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 19.0,
+    "Def INT": 14.0,
+    "Fum Rec": 6.0,
+    "Def TD": 6.0
    }
   },
   {
@@ -7390,29 +7419,6 @@
     "FG 40-49": 24.0,
     "PAT": 10.0,
     "PAT Miss": -2.0
-   }
-  },
-  {
-   "owner": "KARDIAN",
-   "player": "49ers",
-   "nfl": "SF",
-   "pos": "DEF",
-   "gp": 4,
-   "points": 37.0,
-   "stats": {
-    "Blocked Kick": 0.0,
-    "Sacks": 15.0,
-    "Safety": 0.0,
-    "Def INT": 7.0,
-    "Fum Rec": 1.0,
-    "Def TD": 1.0,
-    "Def Return TD": 0.0
-   },
-   "pts_by_cat": {
-    "Sacks": 15.0,
-    "Def INT": 14.0,
-    "Fum Rec": 2.0,
-    "Def TD": 6.0
    }
   },
   {
