@@ -1,31 +1,20 @@
-# TTTR Reconciliation: FAIL
-Updated 2026-12-24 17:52 UTC | Weeks entered: 14
+# TTTR Reconciliation: LIVE
+Updated 2026-12-25 17:53 UTC | Weeks entered: 14
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
-| MARZ | 1804.34 | 1919.58 | -115 | 15 | FAIL |
-| BJ | 1642.56 | 1733.86 | -91 | 15 | FAIL |
-| VINO | 1457.04 | 1550.08 | -93 | 15 | FAIL |
-| PAT ROFF | 1942.64 | 2042.12 | -99 | 15 | FAIL |
-| ANT | 1681.86 | 1743.96 | -62 | 15 | FAIL |
-| GUARINO | 1559.10 | 1670.30 | -111 | 15 | FAIL |
-| ADAM B | 1859.06 | 2004.60 | -146 | 14 | FAIL |
-| PHIL | 1564.10 | 1696.14 | -132 | 15 | FAIL |
-| KARDIAN | 1464.98 | 1535.42 | -70 | 15 | FAIL |
-| MERGY | 1655.56 | 1760.82 | -105 | 15 | FAIL |
-| FIG | 1586.06 | 1629.84 | -44 | 15 | FAIL |
-| MEANY | 1535.74 | 1596.82 | -61 | 15 | FAIL |
+| MARZ | 1804.34 | 1919.58 | -115 | 15 | PENDING |
+| BJ | 1642.56 | 1733.86 | -91 | 15 | PENDING |
+| VINO | 1457.04 | 1554.38 | -97 | 15 | PENDING |
+| PAT ROFF | 1942.64 | 2042.12 | -99 | 15 | PENDING |
+| ANT | 1681.86 | 1758.02 | -76 | 15 | PENDING |
+| GUARINO | 1559.10 | 1675.30 | -116 | 16 | PENDING |
+| ADAM B | 1859.06 | 2010.60 | -152 | 14 | PENDING |
+| PHIL | 1564.10 | 1696.14 | -132 | 15 | PENDING |
+| KARDIAN | 1464.98 | 1535.42 | -70 | 15 | PENDING |
+| MERGY | 1655.56 | 1760.82 | -105 | 15 | PENDING |
+| FIG | 1586.06 | 1629.84 | -44 | 15 | PENDING |
+| MEANY | 1535.74 | 1610.52 | -75 | 15 | PENDING |
 
 ## Flags
-- MARZ: residual -115.24 is not a valid DST points-allowed total for 15 DST games
-- BJ: residual -91.30 is not a valid DST points-allowed total for 15 DST games
-- VINO: residual -93.04 is not a valid DST points-allowed total for 15 DST games
-- PAT ROFF: residual -99.48 is not a valid DST points-allowed total for 15 DST games
-- ANT: residual -62.10 is not a valid DST points-allowed total for 15 DST games
-- GUARINO: residual -111.20 is not a valid DST points-allowed total for 15 DST games
-- ADAM B: residual -145.54 is not a valid DST points-allowed total for 14 DST games
-- PHIL: residual -132.04 is not a valid DST points-allowed total for 15 DST games
-- KARDIAN: residual -70.44 is not a valid DST points-allowed total for 15 DST games
-- MERGY: residual -105.26 is not a valid DST points-allowed total for 15 DST games
-- FIG: residual -43.78 is not a valid DST points-allowed total for 15 DST games
-- MEANY: residual -61.08 is not a valid DST points-allowed total for 15 DST games
+- Game log shows 15 games but Weekly Scores has 14 weeks. Week in progress; reconciliation will settle once scores are entered.
