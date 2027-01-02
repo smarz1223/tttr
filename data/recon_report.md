@@ -1,24 +1,20 @@
-# TTTR Reconciliation: FAIL
-Updated 2027-01-01 18:58 UTC | Weeks entered: 14
+# TTTR Reconciliation: LIVE
+Updated 2027-01-02 17:29 UTC | Weeks entered: 14
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
-| MARZ | 1804.34 | 1789.34 | 15 | 14 | PASS |
-| BJ | 1642.56 | 1647.96 | -5 | 14 | FAIL |
-| VINO | 1457.04 | 1445.04 | 12 | 14 | PASS |
-| PAT ROFF | 1942.64 | 1935.22 | 7 | 14 | FAIL |
-| ANT | 1681.86 | 1672.46 | 9 | 14 | FAIL |
-| GUARINO | 1559.10 | 1544.10 | 15 | 14 | PASS |
-| ADAM B | 1859.06 | 1864.26 | -5 | 13 | FAIL |
-| PHIL | 1564.10 | 1557.10 | 7 | 14 | PASS |
-| KARDIAN | 1464.98 | 1463.98 | 1 | 15 | PASS |
-| MERGY | 1655.56 | 1632.56 | 23 | 14 | PASS |
-| FIG | 1586.06 | 1557.06 | 29 | 14 | PASS |
-| MEANY | 1535.74 | 1520.04 | 16 | 14 | FAIL |
+| MARZ | 1804.34 | 2047.52 | -243 | 16 | PENDING |
+| BJ | 1642.56 | 1824.76 | -182 | 16 | PENDING |
+| VINO | 1457.04 | 1645.02 | -188 | 16 | PENDING |
+| PAT ROFF | 1942.64 | 2151.86 | -209 | 16 | PENDING |
+| ANT | 1681.86 | 1899.82 | -218 | 16 | PENDING |
+| GUARINO | 1559.10 | 1780.98 | -222 | 16 | PENDING |
+| ADAM B | 1859.06 | 2138.54 | -279 | 15 | PENDING |
+| PHIL | 1564.10 | 1796.44 | -232 | 16 | PENDING |
+| KARDIAN | 1464.98 | 1677.94 | -213 | 16 | PENDING |
+| MERGY | 1655.56 | 1895.86 | -240 | 16 | PENDING |
+| FIG | 1586.06 | 1728.26 | -142 | 16 | PENDING |
+| MEANY | 1535.74 | 1731.40 | -196 | 16 | PENDING |
 
 ## Flags
-- BJ: residual -5.40 is not a valid DST points-allowed total for 14 DST games
-- PAT ROFF: residual 7.42 is not a valid DST points-allowed total for 14 DST games
-- ANT: residual 9.40 is not a valid DST points-allowed total for 14 DST games
-- ADAM B: residual -5.20 is not a valid DST points-allowed total for 13 DST games
-- MEANY: residual 15.70 is not a valid DST points-allowed total for 14 DST games
+- Game log shows 16 games but Weekly Scores has 14 weeks. Week in progress; reconciliation will settle once scores are entered.
